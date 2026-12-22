@@ -1,0 +1,16 @@
+,n_missing,pct
+date,0,0.0
+datetime_utc,0,0.0
+id,0,0.0
+latitude,0,0.0
+longitude,0,0.0
+temperature_celsius,0,0.0
+pressure_mb,0,0.0
+wind_u,0,0.0
+wind_v,0,0.0
+NO2,2407,5.87
+CO,2407,5.87
+O3,2448,5.97
+AOD,0,0.0
+pm25,0,0.0
+sensor_name,0,0.0

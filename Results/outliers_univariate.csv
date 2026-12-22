@@ -1,0 +1,10 @@
+variable,IQR,zscore_3,robust_z_3.5
+pm25,1117,149,711
+temperature_celsius,0,2,0
+pressure_mb,2257,17,1480
+wind_u,1624,200,467
+wind_v,1775,564,1037
+NO2,1563,538,1050
+CO,351,155,104
+O3,1004,374,648
+AOD,834,234,416
