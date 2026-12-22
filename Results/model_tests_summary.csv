@@ -1,0 +1,15 @@
+,,MAE,MAE,RMSE,RMSE,R2,R2
+,,mean,std,mean,std,mean,std
+scheme,model,,,,,,
+spatial,gru,3.089,0.234,8.546,3.516,0.29,0.135
+spatial,persistence,3.78,0.3,10.681,4.142,-0.118,0.166
+spatial,ridge,3.758,0.267,8.974,3.504,0.211,0.109
+spatial,train_mean,5.073,0.228,9.963,3.159,-0.003,0.004
+standard,gru,3.004,0.128,8.793,2.43,0.272,0.125
+standard,persistence,3.78,0.191,11.056,2.688,-0.188,0.292
+standard,ridge,3.683,0.12,9.244,2.193,0.187,0.071
+standard,train_mean,5.067,0.114,10.195,2.061,-0.0,0.0
+temporal,gru,3.504,0.386,9.134,3.353,0.222,0.149
+temporal,persistence,3.742,0.561,11.204,4.154,-0.175,0.289
+temporal,ridge,3.792,0.349,9.692,3.287,0.109,0.18
+temporal,train_mean,5.056,0.324,10.312,2.914,-0.028,0.037
