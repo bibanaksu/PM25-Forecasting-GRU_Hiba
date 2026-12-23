@@ -1,0 +1,16 @@
+model_group,model_a,model_b,comparison_axis,spearman_rho,jaccard_top5,rho_threshold_met,jaccard_threshold_met,notes
+G16,gru_pm25,gru_pm25,across_folds,0.5977827050997784,0.569047619047619,False,False,"temporal, mean of 10 fold pairs; jaccard_top3=0.56"
+G16,gru_pm25,gru_pm25,across_folds,0.7006593406593408,0.5214285714285714,False,False,"spatial, mean of 10 fold pairs; jaccard_top3=0.80"
+G16,gru_pm25,gru_pm25,across_folds,0.7446153846153847,0.5476190476190477,False,False,"random_diagnostic, mean of 10 fold pairs; jaccard_top3=0.60"
+G16,gru_pm25,gru_pm25,across_schemes,0.6688806912362595,0.6666666666666666,False,True,temporal vs spatial; jaccard_top3=1.00
+G16,gru_pm25,gru_pm25,across_schemes,0.7571817725875808,0.6666666666666666,False,True,temporal vs random_diagnostic; jaccard_top3=1.00
+G16,gru_pm25,gru_pm25,across_schemes,0.9120879120879121,0.6666666666666666,True,True,spatial vs random_diagnostic; jaccard_top3=1.00
+BL,ridge_pm25,ridge_pm25,across_folds,0.6022172949002218,0.5119047619047619,False,False,"temporal, mean of 10 fold pairs; jaccard_top3=0.53"
+BL,ridge_pm25,ridge_pm25,across_folds,0.7450549450549451,0.5238095238095238,False,False,"spatial, mean of 10 fold pairs; jaccard_top3=0.55"
+BL,ridge_pm25,ridge_pm25,across_folds,0.6619780219780221,0.5214285714285715,False,False,"random_diagnostic, mean of 10 fold pairs; jaccard_top3=0.49"
+BL,ridge_pm25,ridge_pm25,across_schemes,0.4216376634525596,0.25,False,False,temporal vs spatial; jaccard_top3=0.50
+BL,ridge_pm25,ridge_pm25,across_schemes,0.28477098735801143,0.25,False,False,temporal vs random_diagnostic; jaccard_top3=0.50
+BL,ridge_pm25,ridge_pm25,across_schemes,0.8153846153846154,0.6666666666666666,True,True,spatial vs random_diagnostic; jaccard_top3=0.50
+G16,gru_pm25,ridge_pm25,across_models,0.8093126385809314,0.6666666666666666,True,True,temporal; jaccard_top3=0.20
+G16,gru_pm25,ridge_pm25,across_models,0.5120879120879122,0.25,False,False,spatial; jaccard_top3=0.20
+G16,gru_pm25,ridge_pm25,across_models,0.3274725274725274,0.1111111111111111,False,False,random_diagnostic; jaccard_top3=0.20
