@@ -1,0 +1,16 @@
+case,date,station,observed,model_id,predicted,main_occlusion_effects
+low (<10),2025-01-10,VALÈNCIA OLIVERETA,6.400000095367432,gru_pm25,5.391614184779453,pm25 -2.55; wind_u -0.93; pressure_mb +0.38
+low (<10),2025-01-10,VALÈNCIA OLIVERETA,6.400000095367432,ridge_pm25,7.639221668243408,pm25 -0.98; NO2 -0.51; wind_u -0.42
+low (<10),2025-01-10,VALÈNCIA OLIVERETA,6.400000095367432,persistence,6.488372093023256,last observed value
+medium (10-25),2025-04-08,Santa Perpètua de Mogoda,17.0,gru_pm25,12.430798177069942,pm25 +2.12; temperature_celsius +1.07; O3 +0.51
+medium (10-25),2025-04-08,Santa Perpètua de Mogoda,17.0,ridge_pm25,11.199516296386719,pm25 +1.25; NO2 +0.98; wind_u -0.50
+medium (10-25),2025-04-08,Santa Perpètua de Mogoda,17.0,persistence,11.0,last observed value
+high (25-50),2025-08-12,MOMPEAN,27.10956573486328,gru_pm25,15.796820014592434,pm25 +3.86; temperature_celsius -1.99; AOD -0.80
+high (25-50),2025-08-12,MOMPEAN,27.10956573486328,ridge_pm25,14.937908172607422,pm25 +3.66; wind_v +1.05; pressure_mb +0.52
+high (25-50),2025-08-12,MOMPEAN,27.10956573486328,persistence,13.645833333333334,last observed value
+extreme (>50),2025-08-27,CAMPANILLAS CIFA,58.71200180053711,gru_pm25,34.805721689289086,pm25 +22.74; AOD -1.73; temperature_celsius -0.78
+extreme (>50),2025-08-27,CAMPANILLAS CIFA,58.71200180053711,ridge_pm25,31.386672973632812,pm25 +21.21; AOD +1.76; NO2 -0.64
+extreme (>50),2025-08-27,CAMPANILLAS CIFA,58.71200180053711,persistence,71.012,last observed value
+largest GRU error,2025-01-15,Vila-seca,168.0,gru_pm25,12.484608832643778,temperature_celsius +4.24; pm25 -2.28; wind_u +1.26
+largest GRU error,2025-01-15,Vila-seca,168.0,ridge_pm25,9.350946426391602,pm25 -3.18; NO2 +1.61; pressure_mb +0.52
+largest GRU error,2025-01-15,Vila-seca,168.0,persistence,8.0,last observed value
